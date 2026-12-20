@@ -2,5 +2,13 @@
 name = "syntra"
 version = "0.1.0"
 edition = "2024"
+description = "A Rust-native neural network framework focused on efficient execution and intelligent memory management"
+license = "Apache-2.0"
 
 [dependencies]
+faer = "0.24"
+
+cubecl = {
+    version = "0.11.4",
+    features = ["wgpu"]
+}
